@@ -4,6 +4,8 @@
 
 Cybersecurity engineering graduate from **Sana'a University, Faculty of Computer Science**, based in Sana'a, Yemen. I build end-to-end security platforms that turn raw telemetry into actionable detection and response workflows.
 
+[سيرة وأعمال أولية](https://maar711-portfolio.myworkspace-0540.chatgpt.site)
+
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![LightGBM](https://img.shields.io/badge/LightGBM-4.x-02569B?logo=lightgbm&logoColor=white)](https://lightgbm.readthedocs.io/)
 [![Flask](https://img.shields.io/badge/Flask-3.x-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
